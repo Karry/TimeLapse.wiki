@@ -8,7 +8,7 @@ process them and assembly "time-lapse" video from them.
     This tool support automatic shutter speed configuration with some gphoto2 cameras.
     It is useful when light conditions are changing during timelapse capturing.
 
- - *Deflickering* - 
+ - *[Deflickering](Deflickering)* - 
     Tool for "average" luminance of series of images.
 
  - *Stabilize* - 
