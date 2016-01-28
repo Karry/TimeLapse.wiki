@@ -11,12 +11,12 @@ process them and assembly "time-lapse" video from them.
  - *[Deflickering](Deflickering)* - 
     Tool for "average" luminance of series of images.
 
- - *Stabilize* - 
+ - *[Stabilize](Stabilize)* - 
     Tool for stabilize movements in sequence of images.
     It uses vid.stab library for stabilizing. Results are not perfect, 
     but it depens on conditions. Just try it :-)
 
- - *Assembly* - 
+ - *[Assembly](Assembly)* - 
     Tool for build timelapse video from series of images. It support deflickering 
     as part of processing pipeline. Final video assembly is processed by 
     [avconv](https://libav.org/avconv.html) or [ffmpeg](https://www.ffmpeg.org/ffmpeg.html) tool.
