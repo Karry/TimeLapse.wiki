@@ -59,7 +59,7 @@ $ timelapse_capture --device HP ...
 
 ## Adaptive shutter speed
 
-When light conditions are changing during timelapse (sunset, cloudy wheater...) it makes sense to change camera shutter time to avoid underexposured or overexposured images. This functionality is now supported with some GPhoto2-based cameras. For test if specific camera support shutterspeed setting try `--shutterspeed-options`:
+When light conditions are changing during timelapse (sunset, cloudy wheater...) it makes sense to change camera shutter time to avoid underexposured or overexposured images. Alogrithm uses data from previous frames and change shutterspeed smoothly, so it should provide better results for timelapse than automatic exposure setting on camera. This functionality is now supported with some GPhoto2-based cameras. For test if specific camera support shutterspeed setting try `--shutterspeed-options`:
 ```
 $ timelapse_capture --device Nikon --shutterspeed-options
 Using device usb:003,010        "Nikon DSC D5100 (PTP mode)"
