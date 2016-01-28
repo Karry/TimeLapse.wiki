@@ -3,7 +3,7 @@ This tool support automatic shutter speed configuration with some gphoto2 camera
 It is useful when light conditions are changing during timelapse capturing.
 
 ```
-Usage: ./src/timelapse_capture [options]
+Usage: timelapse_capture [options]
 Tool for capture sequence of images from digital camera (V4L or GPhoto2 API).
 
 Options:
