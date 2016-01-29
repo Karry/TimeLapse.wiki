@@ -29,7 +29,7 @@ In some cases is this behavior unwanted and result looks unrealistic (sunrise ti
 
 ## Experimenting with parameters
 
-For testing can be used `--debug-view` option, that combine frame before gamma correction and after side-by-side. And don't forgot turn on verbose output by `--verbose` :-)
+For testing can be used `--debug-view` option, that combine original frame and final frame after gamma correction side-by-side. And don't forgot turn on verbose output by `--verbose` :-)
 
 [![Sunrise Timelapse - deflickering tool test
 ](http://img.youtube.com/vi/haTCpZuoJLs/0.jpg)](http://www.youtube.com/watch?v=haTCpZuoJLs)
