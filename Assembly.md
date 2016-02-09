@@ -53,9 +53,7 @@ Video *fps* (frames per second) can be specified by `--fps` option. Default valu
 
  - Example:
 
-![Blend frames example - frame 1](/Karry/TimeLapse/wiki/blend/1.jpg)
-![Blend frames example - frame 2](/Karry/TimeLapse/wiki/blend/2.jpg)
-![Blend frames example - frame 3](/Karry/TimeLapse/wiki/blend/3.jpg)
+![Blend frames example](/Karry/TimeLapse/wiki/blend/blend.jpg)
 
 If time interval between time when images were captured is not constant (if long exposure don't allow it, for example) speedup in final video will not be constant and can be unrealistic. In such cases can be used `--no-strict-interval` option. It uses real capture time (from EXIF metadata or file modification time) and compute corresponding frame number in final video for each input image.
 
